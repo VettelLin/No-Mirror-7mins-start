@@ -68,11 +68,11 @@ namespace General_PCR18
         // 记录试管插入，10分钟后自动扫描光
         private readonly System.Timers.Timer[] tubeCountdownTimers = new System.Timers.Timer[18];
         // 加热总时间，10分钟 = 600s
-        private readonly int heatingTime = 10 * 1;
+        private readonly int heatingTime = 10 * 60;
         // Lysis 阶段（裂解）：秒
-        private readonly int LysisTime = 7 * 1;
+        private readonly int LysisTime = 7 * 60;
         // Valving 阶段（阀控）：秒
-        private readonly int ValvingTime = 3 * 1;
+        private readonly int ValvingTime = 3 * 60;
         // 当前倒计时, ms
         private readonly int[] tubeCountdownCurrent = new int[18];
 
